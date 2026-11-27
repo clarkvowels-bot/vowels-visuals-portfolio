@@ -4,7 +4,26 @@
       "PowerShell($total = \\(Get-ChildItem \"D:\\\\clarkwebsite\" -Recurse -File | Measure-Object Length -Sum\\).Sum; \"{0:N1} MB total\" -f \\($total/1MB\\); Get-ChildItem \"D:\\\\clarkwebsite\\\\Videos\" | Select-Object Name, @{n=\"MB\";e={\"{0:N1}\" -f \\($_.Length/1MB\\)}})",
       "Bash(curl -s http://localhost:8000/contact.html)",
       "Bash(curl -s http://localhost:8000/projects.html)",
-      "Bash(perl -ni -e 'print unless /href=\"ethos\\\\.html\"/' public/contact.html public/freelance.html public/index.html public/projects.html)"
+      "Bash(perl -ni -e 'print unless /href=\"ethos\\\\.html\"/' public/contact.html public/freelance.html public/index.html public/projects.html)",
+      "Bash(ls -la \"/e/CASED ADS/Drafts\" 2>/dev/null | head -50; echo \"---PARENT---\"; ls -la \"/e/CASED ADS\" 2>/dev/null | head -50)",
+      "Bash(pip --version)",
+      "Bash(ffmpeg -version)",
+      "Bash(git -C /d/clarkwebsite rev-parse --show-toplevel)",
+      "Bash(echo \"=== public/assets/photos ===\" && ls -la public/assets/photos/ 2>/dev/null && echo \"=== gallery folder? ===\" && ls -la public/assets/gallery/ 2>/dev/null; echo \"=== temp images ===\" && ls -la \"/c/Users/clark/AppData/Local/Temp/claude/1e7c5fd74730aa08/811e5635-a4df-4582-9921-50dc87582800/images/\")",
+      "Bash(find \"/c/Users/clark/AppData/Local/Temp/claude/1e7c5fd74730aa08/811e5635-a4df-4582-9921-50dc87582800\" -type f \\\\\\( -name \"*.jpg\" -o -name \"*.jpeg\" -o -name \"*.webp\" -o -name \"*.png\" \\\\\\) -newermt \"2026-11-14 16:05\" 2>/dev/null | sort; echo \"=== full images dir ===\"; ls -la \"/c/Users/clark/AppData/Local/Temp/claude/1e7c5fd74730aa08/811e5635-a4df-4582-9921-50dc87582800/images/\")",
+      "Bash(find \"/c/Users/clark/AppData/Local/Temp/claude\" -type f \\\\\\( -iname \"*.jpg\" -o -iname \"*.jpeg\" -o -iname \"*.webp\" -o -iname \"*.png\" \\\\\\) -newermt \"2026-11-14 16:00\" 2>/dev/null | sort | head -50)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "Bash(curl -s -o /dev/null -w \"freelance.html: %{http_code}\\\\n\" https://clarkvowels.us/freelance.html)",
+      "Bash(curl -s -o /dev/null -w \"alpine-peaks.jpg: %{http_code}\\\\n\" https://clarkvowels.us/assets/photos/alpine-peaks.jpg)",
+      "Bash(curl -s -o /dev/null -w \"cased-collage.webp: %{http_code}\\\\n\" https://clarkvowels.us/assets/photos/cased-collage.webp)",
+      "Bash(curl -s -o /dev/null -w \"premiere-collage-1.webp: %{http_code}\\\\n\" https://clarkvowels.us/assets/photos/premiere-collage-1.webp)",
+      "Bash(curl -s https://clarkvowels.us/freelance.html)",
+      "Bash(curl -s -o /dev/null -w \"location: %{redirect_url}\\\\n\" https://clarkvowels.us/freelance.html)",
+      "Bash(curl -sL https://clarkvowels.us/freelance.html)",
+      "Bash(curl -s -o /dev/null -w \"/freelance : %{http_code}\\\\n\" https://clarkvowels.us/freelance)",
+      "Bash(cp \"/c/Users/clark/AppData/Local/Temp/claude/1e7c5fd74730aa08/811e5635-a4df-4582-9921-50dc87582800/images/21.webp\" \"public/assets/photos/premiere-collage-3.webp\" && ls -la public/assets/photos/premiere-collage-3.webp)"
     ]
   }
 }
